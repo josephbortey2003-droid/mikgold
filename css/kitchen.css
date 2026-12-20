@@ -1,0 +1,41 @@
+/* Mik's Kitchen — own palette from its logo: deep red, leaf green, warm paper */
+.page-kitchen{--accent:#B3122E;--accent2:#3E7B2C;--magenta-d:#8E0E24;--k-ink:#1E1410;--k-paper:#FBF5EC}
+.page-kitchen h2{font-family:'Playfair Display',Georgia,serif;text-transform:none;font-weight:700;letter-spacing:0}
+.page-kitchen .hero h1{font-family:'Playfair Display',Georgia,serif;text-transform:none;font-style:italic;font-weight:700}
+.page-kitchen .hero::before{background:linear-gradient(180deg,rgba(30,20,16,.3),rgba(30,20,16,.35) 40%,rgba(30,20,16,.9))}
+.page-kitchen .hero .eyebrow{background:var(--accent)}
+.k-logo{height:92px;width:auto;border-radius:12px;margin-bottom:1.2rem;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.k-paper{background:var(--k-paper) url("../img/leaf.svg") 0 0/220px repeat}
+.k-dark{background:var(--k-ink) url("../img/leaf-dark.svg") 0 0/240px repeat;color:#fff}
+.k-dark .eyebrow{color:#F2B33D}
+.k-dark .lead{color:rgba(255,255,255,.8)}
+.k-stats{display:flex;gap:2.5rem;margin:1.8rem 0}
+.k-stats strong{display:block;font-family:'Playfair Display',serif;font-size:3.4rem;line-height:1;color:var(--accent)}
+.k-stats span{font-size:.9rem;color:var(--muted)}
+.k-menu{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;margin-top:2.4rem;align-items:stretch}
+.k-feature{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;display:flex;align-items:flex-end;isolation:isolate}
+.k-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.k-feature::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.85))}
+.k-feature div{padding:1.8rem}
+.k-feature h3{font-family:'Playfair Display',serif;font-size:1.9rem}
+.k-list{list-style:none;display:flex;flex-direction:column;justify-content:center}
+.k-list li{padding:1.2rem 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.k-list b{display:block;font-family:'Playfair Display',serif;font-size:1.3rem;color:#F2B33D}
+.k-list span{opacity:.8}
+.k-feat{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.4rem}
+.k-feat article{background:var(--k-paper);border-radius:var(--r);padding:1.6rem;border-bottom:4px solid var(--accent2)}
+.k-feat article:nth-child(odd){border-color:var(--accent)}
+.k-feat span{font-size:2rem}
+.k-feat h3{font-family:'Playfair Display',serif;font-size:1.3rem;margin:.6rem 0 .4rem}
+.k-feat p{color:var(--muted);font-size:.96rem}
+.k-feat a{display:inline-block;margin-top:.6rem;font-weight:700;color:var(--accent);text-decoration:none}
+.k-gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:1rem;margin-top:2.4rem}
+.k-gallery img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.k-gallery .g1{grid-row:span 2}
+.page-kitchen .cards .ic{background:var(--accent)}
+.page-kitchen .values li::before{color:var(--accent)}
+@media (max-width:900px){
+  .k-menu{grid-template-columns:1fr}.k-feat{grid-template-columns:1fr 1fr}
+  .k-gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.k-gallery .g1{grid-column:span 2;grid-row:auto}
+}
+@media (max-width:560px){.k-feat{grid-template-columns:1fr}}
